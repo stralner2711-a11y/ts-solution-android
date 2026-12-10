@@ -1,20 +1,22 @@
 {
-  "latestVersion": "2.2.2",
-  "stableVersion": "2.2.2",
-  "activeVersion": "2.2.2",
-  "previousStableVersion": "2.2.1",
-  "latestVersionCode": 31,
-  "stableVersionCode": 31,
-  "activeVersionCode": 31,
-  "apkDownloadUrl": "https://github.com/stralner2711-a11y/ts-solution-android/releases/download/v2.2.2/TS-Studio-2.2.2.apk",
-  "stableApkDownloadUrl": "https://github.com/stralner2711-a11y/ts-solution-android/releases/download/v2.2.2/TS-Studio-2.2.2.apk",
-  "previousStableApkDownloadUrl": "https://github.com/stralner2711-a11y/ts-solution-android/releases/download/v2.2.1/TS-Studio-2.2.1.apk",
-  "releasePageUrl": "https://github.com/stralner2711-a11y/ts-solution-android/releases/tag/v2.2.2",
+  "latestVersion": "2.2.3",
+  "stableVersion": "2.2.3",
+  "activeVersion": "2.2.3",
+  "previousStableVersion": "2.2.2",
+  "latestVersionCode": 32,
+  "stableVersionCode": 32,
+  "activeVersionCode": 32,
+  "apkSha256": "bf9f42bcd4b1acd60dd4279651de756ce98be97c3269f884c0cdaebac1910af0",
+  "apkDownloadUrl": "https://github.com/stralner2711-a11y/ts-solution-android/releases/download/v2.2.3/TS-Studio-2.2.3.apk",
+  "stableApkDownloadUrl": "https://github.com/stralner2711-a11y/ts-solution-android/releases/download/v2.2.3/TS-Studio-2.2.3.apk",
+  "previousStableApkDownloadUrl": "https://github.com/stralner2711-a11y/ts-solution-android/releases/download/v2.2.2/TS-Studio-2.2.2.apk",
+  "releasePageUrl": "https://github.com/stralner2711-a11y/ts-solution-android/releases/tag/v2.2.3",
   "downloadPageUrl": "https://stralner2711-a11y.github.io/ts-solution-android/",
   "changelog": [
-    "Sikkerhedsopdatering til Capacitor Android 7.6.10"
+    "I dag-kø og handlingslog på kompatible Studio-servere. Det hidtidige overblik bevares på ældre servere.",
+    "Installér oven på den eksisterende app. Hvis appen beder om ny parring, skal du bruge en ny engangskode fra Studio."
   ],
   "forceUpdate": false,
   "defectiveVersions": [],
-  "updatedAt": "2026-11-19"
+  "updatedAt": "2026-12-10"
 }
